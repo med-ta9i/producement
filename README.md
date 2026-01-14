@@ -149,7 +149,7 @@ Un pipeline de données moderne qui :
 ## 📁 Structure du Projet
 
 ```
-procurement-pipeline/
+procurement/
 ├── 📂 airflow/                          # Orchestration Apache Airflow
 │   ├── dags/
 │   │   └── procurement_pipeline_dag.py  # DAG principal (7 tâches, 22h00)
